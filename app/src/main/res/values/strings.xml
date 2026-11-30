@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ComposeOne</string>
+    <string name="hello_android">Hello android</string>
+    <string name="jetpack_text">Jetpack Compose — это современный набор инструментов для создания пользовательского интерфейса (UI) на Android, разработанный Google.</string>
+    <string name="standard_icon">Стандартная иконка</string>
+    <string name="phone">Телефон</string>
+    <string name="address">Адрес</string>
+    <string name="email">E-mail</string>
+
+</resources>
